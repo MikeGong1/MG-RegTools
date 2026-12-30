@@ -1,4 +1,4 @@
-Scope for MGRegTools
+Scope for MG-RegTools
 
 This license applies only to original, separately licensable MG contributions. It does not replace any upstream or third-party terms or revoke rights already granted.
 

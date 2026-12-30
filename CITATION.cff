@@ -4,9 +4,9 @@ message: |
   Integrated analysis of genomic and transcriptomic data for the discovery of splice-associated variants in cancer. Nature Communications, 2023.
   https://doi.org/10.1038/s41467-023-37266-6
 type: software
-title: "MGRegTools"
+title: "MG-RegTools"
 authors:
   - name: "MikeGong1"
-repository-code: "https://github.com/MikeGong1/MGRegTools"
-commit: "5b8608646493f17647fbd835fd03f19279e2ab32"
-url: "https://github.com/MikeGong1/MGRegTools/tree/5b8608646493f17647fbd835fd03f19279e2ab32"
+repository-code: "https://github.com/MikeGong1/MG-RegTools"
+version: "1.0.0"
+url: "https://github.com/MikeGong1/MG-RegTools/releases/tag/v1.0.0"
